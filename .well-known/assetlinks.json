@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.oddbytestudios.truesurvive",
+      "sha256_cert_fingerprints": [
+        "FA:0D:FC:14:8F:20:C7:25:1D:31:17:C7:A9:05:9B:E2:0B:B8:C9:0D:AF:B4:07:70:FA:BE:39:0A:F7:E7:07:BE"
+      ]
+    }
+  }
+]
