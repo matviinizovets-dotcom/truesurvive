@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.onrender.truesurvive.twa",
+        "sha256_cert_fingerprints": ["5B:44:09:09:23:B3:AA:66:55:00:B7:74:11:6E:89:3D:00:02:3A:60:8D:CE:4B:5D:50:B0:92:E0:E1:87:99:B8"]
+      }
+    }]
